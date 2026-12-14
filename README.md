@@ -2,6 +2,10 @@
 
 React/TypeScript workspace for AI banner planning, image generation/editing, reusable avatars, canvas editing, and short video storyboards. Uses Better Auth sessions with Neon PostgreSQL and the separate [Banner Creator API](https://github.com/Viral-Ad-Media/banner-creator-api); provider, auth and database keys stay on the server.
 
+## Requirements documentation
+
+See [PRD, TRD and CRD documents](docs/requirements/README.md) for product scope, technical requirements and customer acceptance criteria.
+
 ## Local setup
 
 Use Node.js 22.12+ and npm. Clone both repositories into sibling directories named `banner-creator` and `banner-creator-api`.
